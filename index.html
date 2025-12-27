@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photostay</title>
+  <meta name="description" content="Álbumes, stickers y fotolibros personalizados. Diseñamos tus recuerdos y los convertimos en algo que se queda para siempre." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Ir al inicio">
+        <span class="brand__dot"></span>
+        <span class="brand__name">Photostay</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+        <ul class="nav__list" id="navList">
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="btn btn--small" href="#contacto">Pedir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge">Personalizado • Tapa dura • Stickers</p>
+          <h1>Convertí tus fotos en recuerdos que se quedan.</h1>
+          <p class="muted">
+            Álbumes, fotolibros y stickers hechos a medida. Vos mandás las fotos, nosotras nos encargamos del diseño,
+            y lo imprimimos.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#productos">Ver productos</a>
+            <a class="btn btn--ghost" href="#contacto">Quiero mi álbum</a>
+          </div>
+
+          <div class="hero__mini">
+            <div class="mini">
+              <p class="mini__title">Entrega</p>
+              <p class="mini__text">Buenos Aires</p>
+            </div>
+            <div class="mini">
+              <p class="mini__title">Diseño</p>
+              <p class="mini__text">Preview antes de imprimir</p>
+            </div>
+            <div class="mini">
+              <p class="mini__title">Soporte</p>
+              <p class="mini__text">WhatsApp directo</p>
+            </div>
+          </div>
+        </div>
+
+    <!-- Productos -->
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Productos</h2>
+          <p class="muted">Elegí lo que querés. Todo se hace personalizado.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="p-card" data-product="Fotolibro tapa dura">
+            <h3>Fotolibro tapa dura</h3>
+            <p class="muted">Ideal para viajes, parejas y/o cumpleaños.</p>
+            <ul class="list">
+              <li>Papel ilustración </li>
+              <li>20–60 páginas</li>
+              <li>Diseño a medida</li>
+            </ul>
+            <button class="btn btn--small js-select">Elegir</button>
+          </article>
+
+          <article class="p-card" data-product="Álbum clásico (tapa dura)">
+            <h3>Álbum clásico</h3>
+            <p class="muted">Estilo álbum tradicional, con hojas gruesas y armado prolijo.</p>
+            <ul class="list">
+              <li>Tapa dura</li>
+              <li>Papel Ilustración</li>
+              <li>Papel couché</li>
+            </ul>
+            <button class="btn btn--small js-select">Elegir</button>
+          </article>
+
+          <article class="p-card" data-product="Stickers personalizados">
+            <h3>Stickers personalizados</h3>
+            <p class="muted">Packs para termos, cuadernos, regalos y scrapbooks.</p>
+            <ul class="list">
+              <li>Papel couché</li>
+              <li>Múltiples tamaños</li>
+              <li>Packs temáticos</li>
+            </ul>
+            <button class="btn btn--small js-select">Elegir</button>
+          </article>
+
+          <article class="p-card" data-product="Pack regalo (álbum + stickers)">
+            <h3>Pack regalo</h3>
+            <p class="muted">La opción más vendible: lindo, fácil y emotivo.</p>
+            <ul class="list">
+              <li>Llavero</li>
+              <li>Albúm</li>
+              <li>Cuadro de fotos</li>
+            </ul>
+            <button class="btn btn--small js-select">Elegir</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section section--alt" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <h2>Cómo funciona</h2>
+          <p class="muted">Simple y rápido. Vos elegís, yo lo hago.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step__num">1</span>
+            <h3>Elegís el producto</h3>
+            <p class="muted">Fotolibro, álbum o stickers.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">2</span>
+            <h3>Mandás tus fotos</h3>
+            <p class="muted">Por Drive.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">3</span>
+            <h3>Diseño + preview</h3>
+            <p class="muted">Te muestro antes de imprimir.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">4</span>
+            <h3>Imprimimos y entrego</h3>
+            <p class="muted">Retiro o envío.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precios -->
+    <section class="section" id="precios">
+      <div class="container">
+        <div class="section__head">
+          <h2>Precios</h2>
+          <p class="muted">Precios orientativos. Se ajusta por tamaño y páginas.</p>
+        </div>
+
+        <div class="grid pricing">
+          <div class="price">
+            <h3>Stickers</h3>
+            <p class="price__tag">A partir de $5.000</p>
+            <p class="muted">Pack x 20/30 (según tamaño)</p>
+          </div>
+
+          <div class="price">
+            <h3>Álbum</h3>
+            <p class="price__tag">A partir de $50.000</p>
+            <p class="muted">Dependiendo la cantidad de páginas</p>
+          </div>
+
+          <div class="price">
+            <h3>Pack regalo</h3>
+            <p class="price__tag">A partir de $70.000</p>
+            <p class="muted">Álbum + stickers + packaging</p>
+          </div>
+        </div>
+        <p class="muted small">
+          *Los precios son ejemplo. Varían dependiendo la cantidad.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>Preguntas frecuentes</h2>
+          <p class="muted">Lo que siempre te van a preguntar.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>¿Cuánto tarda?</summary>
+            <p class="muted">Depende del producto. Normalmente 7–10 días.</p>
+          </details>
+          <details>
+            <summary>¿Puedo ver el diseño antes de imprimir?</summary>
+            <p class="muted">Sí. Siempre te mando preview y se imprime recién cuando lo aprobás.</p>
+          </details>
+          <details>
+            <summary>¿Hacés envíos?</summary>
+            <p class="muted">Sí, solo en Buenos Aires.</p>
+          </details>
+          <details>
+            <summary>¿Cómo te mando las fotos?</summary>
+            <p class="muted">Drive, para conservar la calidad de las fotos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="section__head">
+          <h2>Contacto</h2>
+          <p class="muted">Contame qué querés hacer y te paso presupuesto.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="form">
+            <label>
+              Nombre
+              <input type="text" id="name" placeholder="Tu nombre" required />
+            </label>
+
+            <label>
+              Producto
+              <select id="product" required>
+                <option value="">Elegí una opción</option>
+                <option>Fotolibro tapa dura</option>
+                <option>Álbum clásico</option>
+                <option>Stickers personalizados</option>
+                <option>Pack regalo</option>
+              </select>
+            </label>
+
+            <label>
+              Detalles
+              <textarea id="details" rows="4" placeholder="Ej: 30 páginas, tema viaje a MDQ, entrega para el viernes..." required></textarea>
+            </label>
+
+            <button class="btn" type="submit">Enviar por WhatsApp</button>
+            <p class="muted small">Esto abre WhatsApp con el mensaje armado (no guarda datos).</p>
+          </form>
+
+          <div class="contact__box">
+            <h3>Datos rápidos</h3>
+            <p class="muted">📍 Buenos Aires</p>
+            <p class="muted">🕒 Entrega: 5–10 días hábiles</p>
+            <p class="muted">💬 Atención: WhatsApp</p>
+            <a class="btn btn--ghost" id="whatsBtn" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp -->
+  <a class="float" id="floatWpp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+    💬
+  </a>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted small">Photostay • Hecho con amor.</p>
+    </div>
+  </footer>
+
+  <script src="./javascript.js"></script>
+</body>
+</html>
